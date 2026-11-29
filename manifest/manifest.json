@@ -1,0 +1,202 @@
+{
+  "name": "HGhub-Plugin",
+  "description": "HPP 1.0 single-file data sources",
+  "plugins": [
+    {
+      "id": "bfzy.source",
+      "name": "Baofeng Resources",
+      "version": "1.0.4",
+      "description": "Single-file source for the Baofeng Resources collection API: search, categories, details and direct m3u8 playback; hides four directories (movie commentary, trailers, sports events, short drama collection); multi-episode titles are listed by their actual episode count, and when a stream probe fails it switches to other distribution domains with the same path",
+      "url": "../plugins/bfzy.source.js"
+    },
+    {
+      "id": "tangxin.vlog",
+      "name": "Tangxin Vlog",
+      "version": "1.0.1",
+      "description": "Tangxin Vlog: home sections, performers and tags, full-index search, direct m3u8 playback",
+      "url": "../plugins/tangxin.vlog.js"
+    },
+    {
+      "id": "av321.source",
+      "name": "321AV",
+      "version": "1.0.0",
+      "description": "321AV: home sections, three categories, search, details and direct multi-line HLS playback",
+      "url": "../plugins/av321.source.js"
+    },
+    {
+      "id": "hanime16.source",
+      "name": "H-Anime hanime16",
+      "version": "1.0.1",
+      "description": "hanime16: home sections, genre and sort filters, search, details, direct 1080P/720P/480P playback",
+      "url": "../plugins/hanime16.source.js"
+    },
+    {
+      "id": "juzong.source",
+      "name": "Juzong Cinema",
+      "version": "1.0.1",
+      "description": "Juzong Cinema (juzong01.me): home sections, paging for four categories, search, details and resolving of the encrypted \"Juzong exclusive\" line (direct link obtained through the wgart API); covers are read from lazy-load attributes and inline background images, and entries without an image are filtered out",
+      "url": "../plugins/juzong.source.js"
+    },
+    {
+      "id": "hlws.source",
+      "name": "51 Heiliao",
+      "version": "1.0.0",
+      "description": "51 Heiliao (51hlws.com): home sections, paging for 14 categories, search, details and direct HLS; covers automatically switch to a plaintext image source",
+      "url": "../plugins/hlws.source.js"
+    },
+    {
+      "id": "chengguo.source",
+      "name": "Chengguo Short Drama",
+      "version": "1.0.2",
+      "description": "Chengguo Short Drama (chengguodj.com): six home sections, paging by category, search, details and HLS playback; covers from the encrypted image host automatically switch to a plaintext mirror on the same path",
+      "url": "../plugins/chengguo.source.js"
+    },
+    {
+      "id": "jisu.source",
+      "name": "Jisu Drama",
+      "version": "1.0.1",
+      "description": "Jisu Drama (jisuzhuiju.com): five home sections, paging for four channels, search, details and direct multi-line HLS; the short drama channel has a single upstream line whose CDN is shut down, so it is not offered for now",
+      "url": "../plugins/jisu.source.js"
+    },
+    {
+      "id": "kxyy.source",
+      "name": "Kaixin Cinema",
+      "version": "1.0.0",
+      "description": "Kaixin Cinema (kxyy1.cc): paging for four categories, search through the suggestion API, details and direct multi-line m3u8 playback; JSON-wrapped pages are unwrapped automatically, with mirror rotation",
+      "url": "../plugins/kxyy.source.js"
+    },
+    {
+      "id": "dhvideo.source",
+      "name": "Douhua Movies",
+      "version": "1.0.0",
+      "description": "Douhua Movies (dhvideo.cc): paging for five channels, search, multi-line details; playback redirects to HLS through /api/m3u8, and the plugin solves the sha1 proof-of-work check itself when it appears",
+      "url": "../plugins/dhvideo.source.js"
+    },
+    {
+      "id": "auete.source",
+      "name": "Auete Video",
+      "version": "1.0.0",
+      "description": "Auete Video (aeete.com): five now-showing home sections, paging for nine channels, multi-line details; the playback URL is inlined as base64, and lines are switched automatically when fetching a stream fails. Site search requires an image captcha, so search is not offered",
+      "url": "../plugins/auete.source.js"
+    },
+    {
+      "id": "netflixgc.source",
+      "name": "Netflix Factory",
+      "version": "1.0.1",
+      "description": "Netflix Factory (netflixgc.com): five home sections, paging for five categories, search, details and direct multi-line HLS; covers are unwrapped from the Baidu image proxy to the real image host, and the live category is removed",
+      "url": "../plugins/netflixgc.source.js"
+    },
+    {
+      "id": "cg91.source",
+      "name": "91 Chigua",
+      "version": "1.0.2",
+      "description": "91 Chigua (91cg1.com): paging for 25 categories, search, details with multi-part videos; covers are decrypted with ResourceRef and a native aes-cbc transform, and playback uses the HLS direct link from the DPlayer config",
+      "url": "../plugins/cg91.source.js"
+    },
+    {
+      "id": "av591.source",
+      "name": "591AV",
+      "version": "1.0.0",
+      "description": "591AV / PPP.Porn (591av.ws): five home sections, `from`-based paging across 33 categories, search, details and direct HLS links; stream requests send a Referer, and expiry is declared from the timestamp in the address",
+      "url": "../plugins/av591.source.js"
+    },
+    {
+      "id": "huangguo.source",
+      "name": "Huangguo Short Drama",
+      "version": "1.0.1",
+      "description": "Huangguo Short Drama (huangguoai.com): home sections, categories and rankings, search, details, HLS playback and image-text posts. Covers use the site's AES-CBC image host protocol, with the expiring auth_key stripped; stream expiry is set from the real expiry time in the signature (expiresAt); empty categories are detected automatically and hidden",
+      "url": "../plugins/huangguo.source.js"
+    },
+    {
+      "id": "dbku.source",
+      "name": "Duboku",
+      "version": "1.0.1",
+      "description": "Duboku single-file source: eight channels (region/year/genre/language/sort filters), search, details and direct HLS; decodes the Base64 + URL encoding of player_data on the play page itself",
+      "url": "../plugins/dbku.source.js"
+    },
+    {
+      "id": "yingxi.source",
+      "name": "Yingxi Video",
+      "version": "1.0.1",
+      "description": "Yingxi Video single-file source: five channels (movies, TV series with subcategories, variety shows, animation, documentaries) with region, initial letter and sort filters, search, details and direct playback; the play page gives the URL in plain text in player_aaaa, and the real CDN URL behind the site m3u8proxy is recovered by the plugin",
+      "url": "../plugins/yingxi.source.js"
+    },
+    {
+      "id": "hhkan.source",
+      "name": "Haohaokan",
+      "version": "1.0.3",
+      "description": "Haohaokan single-file source: home sections, five channels, keyword search, details and multi-line HLS; the site blocks crawlers with the cdndefend SHA1 proof of work, and the plugin computes the cookie locally with a pure JS single-block hash, without using host native calls",
+      "url": "../plugins/hhkan.source.js"
+    },
+    {
+      "id": "heiliao.source",
+      "name": "Heiliao",
+      "version": "1.0.3",
+      "description": "Heiliao single-file source: latest videos on the home page, 30 Chigua sections, keyword search, details and multi-line HLS; the video address is rendered server-side into the player config and played directly with its auth_key",
+      "url": "../plugins/heiliao.source.js"
+    },
+    {
+      "id": "hl365.source",
+      "name": "Heiliao Never Closes",
+      "version": "1.1.0",
+      "description": "Heiliao Never Closes single-file source: latest feed on the home page, 20 Chigua sections, keyword search, details and per-episode HLS; playback addresses sit in the player's data-config with an auth_key and play directly. The time field in that signature is only checked, not expired by time. Detail pages are reused for 90 seconds. Covers come from an encrypted image host and are decrypted by the host app",
+      "url": "../plugins/hl365.source.js"
+    },
+    {
+      "id": "pianku.source",
+      "name": "Pianku",
+      "version": "1.1.0",
+      "description": "Pianku (4k01.pianku.online) single-file source: nine-grid home sections, four main categories, keyword search, details and episodic HLS; the play page puts the source in player_aaaa, its own m3u8 lines play directly, and the Tencent/Youku/Bilibili/iQIYI lines are handed to the system to open as external",
+      "url": "../plugins/pianku.source.js"
+    },
+    {
+      "id": "dpw.source",
+      "name": "66 Blockbusters",
+      "version": "1.1.0",
+      "description": "66 Blockbusters (77dpw.vip) single-file source: six home sections, paging for five channels, details and episodic HLS; the play page source is base64+urlencode ciphertext, the fast line plays directly, and the Tencent/iQIYI/Mango/Bilibili lines are handed to the system to open as external; site search requires an image captcha and is not offered",
+      "url": "../plugins/dpw.source.js"
+    },
+    {
+      "id": "lovebox.source",
+      "name": "18PORNY",
+      "version": "1.0.0",
+      "description": "18PORNY (lovebox.xm0108.lol) single-file source: nine home sections, paging for nine main categories and 41 subcategories, short-drama library, keyword search, single-episode details and episode selection, direct HLS; the playback address comes from player_aaaa on the play page, and the m3u8, AES-128 key and segments are all absolute URLs",
+      "url": "../plugins/lovebox.source.js"
+    },
+    {
+      "id": "duanju55.source",
+      "name": "55 Short Dramas",
+      "version": "1.0.0",
+      "description": "55 Short Dramas (duanju55.com) single-file source: MacCMS + shoutu39 template, home carousel and three recommendation rows, paging for six plot categories plus more than forty theme tags, keyword search, details and direct HLS; each title has a single full-length source, the playback URL is in player_aaaa on the play page, and the m3u8 and segments are unencrypted",
+      "url": "../plugins/duanju55.source.js"
+    },
+    {
+      "id": "mfdmgw.source",
+      "name": "Free Anime",
+      "version": "1.0.1",
+      "description": "Free Anime (mfdmgw.com) single-file source: MacCMS + mxpro template, home carousel and five language sections, hot ranking and weekly airing schedule; site-wide lists are paged through the in-site ajax API (category pages do not paginate), and search uses the ajax suggestion API to get around the image captcha; details include episodes, the play page takes the direct m3u8 from player_aaaa, and both the Feifan and Baofeng sources are returned when both exist; covers are taken from data-original because the site src is the same placeholder image",
+      "url": "../plugins/mfdmgw.source.js"
+    },
+    {
+      "id": "kkphim.source",
+      "name": "KKPhim",
+      "version": "1.0.0",
+      "description": "KKPhim (phimapi.com) single-file source: Vietnamese-subtitled and dubbed movies and series, home rows for the latest updates and four lists, categories by list, genre and country, keyword search, details with every subtitle and dub server, and direct HLS from link_m3u8; an episode with only an embed player is handed to the system as external",
+      "url": "../plugins/kkphim.source.js"
+    },
+    {
+      "id": "nguonc.source",
+      "name": "NguonC",
+      "version": "1.0.0",
+      "description": "NguonC (phim.nguonc.com) single-file source: Vietnamese-subtitled and dubbed movies and series, home rows for the latest updates and four lists, categories by list, genre and country, keyword search and details with every server; the API gives only an embed player that works framed by the NguonC site, so playback opens the title page on phim.nguonc.com in the browser as external, and a direct m3u8 plays in the app when the API provides one",
+      "url": "../plugins/nguonc.source.js"
+    },
+    {
+      "id": "vsmov.source",
+      "name": "VSMov",
+      "version": "1.0.0",
+      "description": "VSMov (vsmov.com) single-file source: Vietnamese-subtitled and dubbed movies and series, home rows for the latest updates, series, movies and cinema releases, categories by list, genre and country, keyword search and details with every server; playback reads the HLS address from the embed player config, and each segment carries a PNG header before the MPEG-TS data that the plugin strips through transformResource",
+      "url": "../plugins/vsmov.source.js"
+    }
+  ]
+}
